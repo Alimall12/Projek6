@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <string-array name="negara">
+            <item>+62</item>
+            <item>+60</item>
+            <item>+65</item>
+            <item>+1</item>
+            <item>+44</item>
+            <item>+81</item>
+        </string-array>
+
+        <string-array name="kategori">
+            <item>Pilih Kategori</item>
+            <item>Rumah</item>
+            <item>Kantor</item>
+            <item>Sekolah</item>
+            <item>Ponsel Pribadi</item>
+            <item>Ponsel Kantor</item>
+            <item>Lainnya</item>
+        </string-array>
+</resources>
